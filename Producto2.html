@@ -1,0 +1,102 @@
+<<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Producto2</title>
+<style type="text/css">
+body,td,th {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	color: #06F;
+	font-size: 24px;
+}
+body {
+	background-color: #FCF;
+}
+</style>
+</head>
+
+<body>
+<blockquote>
+  <blockquote>
+    <blockquote>
+      <blockquote>
+        <blockquote>
+          <blockquote>
+            <p><strong>AROMA DULCE   CON FLORES   SUAVES.</strong></p>
+            <blockquote>
+              <p><img src="perfume2.jpeg" width="378" height="358" />280.lp</p>
+              <blockquote>
+                <blockquote>
+                  <blockquote>
+                    <p>Valentine</p>
+                  </blockquote>
+                </blockquote>
+              </blockquote>
+            </blockquote>
+          </blockquote>
+        </blockquote>
+      </blockquote>
+    </blockquote>
+  </blockquote>
+</blockquote>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botón de Like</title>
+  <style>
+    .like-button {
+      background-color: #1877F2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .like-button:hover {
+      background-color: #145DB2;
+    }
+
+    .liked {
+      background-color: #00C851;
+    }
+
+    .contador {
+      margin-left: 10px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+    
+  <button class="like-button" id="btnLike">👍 Me gusta</button>
+  <span class="contador" id="contador">0</span>
+
+  <script>
+    let contador = 0;
+    const boton = document.getElementById('btnLike');
+    const mostrarContador = document.getElementById('contador');
+
+    boton.addEventListener('click', () => {
+      contador++;
+      mostrarContador.textContent = contador;
+      boton.classList.toggle('liked');
+    });
+  </script>
+
+</body>
+</html>
+
+  <a href="Producto3.html ">ir a la siguiente página</a>
+
+</body>
+</html>
